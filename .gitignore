@@ -1,0 +1,8 @@
+logger
+simulator
+tests
+*.exe
+*.obj
+*.o
+data/
+*.tmp
